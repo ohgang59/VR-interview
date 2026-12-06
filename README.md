@@ -1,5 +1,4 @@
 # VR__interview
-
 가상 면접 시스템 소개 사이트(html,css)
 
 https://asapinterview.netlify.app
@@ -11,3 +10,5 @@ https://asapinterview.netlify.app
 회사 경념 이념에 맞는 지원자를 뽑도록 하였습니다.
 
 면접 결과를 바탕으로 AI가 객관적인 점수를 매겨 레포트를 제공합니다.
+
+
